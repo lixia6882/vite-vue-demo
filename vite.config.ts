@@ -19,7 +19,7 @@ import { ElementPlusResolver } from 'unplugin-vue-components/resolvers';
 export default defineConfig(({ mode }) => {
   // 加载当前模式（development/production）的环境变量
   const env = loadEnv(mode, process.cwd(), '');
-  //console.log('env===', env);
+  console.log('env===', env);
   return {
     base: env.VITE_PREFIX_PATH,
     plugins: [
